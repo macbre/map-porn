@@ -22650,6 +22650,80 @@
     "travel_direction": "F",
     "to_elevation_level": -1
    }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -6.5757325,
+      62.2552018
+     ],
+     [
+      -6.544256,
+      62.2578968
+     ]
+    ]
+   },
+   "properties": {
+    "street_name": "Gamli \u00c1rnafjar\u00f0artunnilin",
+    "tunnel": 1,
+    "closed": 1,
+    "construction_year": 1965
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -6.5434472,
+      62.258766
+     ],
+     [
+      -6.5213775,
+      62.2745913
+     ],
+     [
+      -6.5212929,
+      62.2746555
+     ],
+     [
+      -6.5212499,
+      62.274711
+     ]
+    ]
+   },
+   "properties": {
+    "street_name": "Gamli Hvannasundstunnilin",
+    "tunnel": 1,
+    "closed": 1,
+    "construction_year": 1967
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -6.9138162,
+      61.5603268
+     ],
+     [
+      -6.9249926,
+      61.5721476
+     ]
+    ]
+   },
+   "properties": {
+    "street_name": "Gamli Hvalbiartunnilin",
+    "tunnel": 1,
+    "closed": 1,
+    "construction_year": 1963
+   }
   }
  ]
 }
