@@ -28,29 +28,29 @@
 				<h1 lang="en">Faroe Islands</h1>
 				<h1 lang="pl">Wyspy Owcze</h1>
 
-				<h2 lang="en">Salmon and seaweed farming</h2>
-				<h2 lang="pl">Hodowla łososia i wodorostów</h2>
+				<h2 lang="en">Tunnels</h2>
+				<h2 lang="pl">Tunele</h2>
 
 				<legend>
-					<img src="https://www.flickr.com/photo_download.gne?id=33371719174&secret=769cc41fcc&size=k&source=photoPageEngagement">
+					<img src="https://www.flickr.com/photo_download.gne?id=55460475495&secret=68082c6961&size=k&source=photoPageEngagement">
 <!--					<div id="legend-overlay">🧻</div>-->
 					<p lang="en">
-						<span class="marker red">&nbsp;</span> The first attempts to <strong>farm trout and salmon</strong> on Faroe Islands were made in 1968. After a number of ups and downs, the industry started to move forward again in 2005, with only a few companies left.
+						<strong>Twenty-five tunnels</strong> cut through the Faroese rock. Three of them run beneath the floors of the fjords.
 						<br><br>
-						The largest of these is <strong>Bakkafrost</strong>, which accounts for over 80% of total production. It is followed by Hiddenfjord and Mowi.
+						<strong>The first tunnel</strong>, connecting the settlements of Hvalba and Trongisvágur, opened in 1963. The <em>Vágatunnilin</em>, <strong>the first undersea tunnel</strong>, connected the airport with the rest of the archipelago in 2002.
 						<br><br>
-						<span class="marker green">&nbsp;</span> <strong>Ocean Rainforest</strong> is developing an innovative system for <strong>seaweed cultivation in open oceans</strong>. The company has two cultivation areas where <em>Saccharina latissima</em> (commonly known as <strong>sugar kelp</strong>) is grown on ~220 km of seeded lines. Seaweed harvested year-round is processed at a plant in Kaldbak.
+						In recent years, the single-lane, unlit tunnels dating from the pioneering 1960s have been replaced by modern structures.
 						<br><br>
-						<strong>TARI – Faroe Seaweed</strong> - a company located in Fámjin - owns a cultivation area in Kaldbaksfjørður.
+						The twenty-fifth tunnel in operation in the Faroes is the <em>Dalstunnilin</em>, which opened in July 2026.
 					</p>
 					<p lang="pl">
-						<span class="marker red">&nbsp;</span> Pierwsze próby <strong>hodowli pstrąga i łososia</strong> podjęto na Wyspach Owczych w 1968 roku. Po wielu wzlotach i upadkach w 2005 roku branża zaczęła się ponownie rozwijać.
+						<strong>Dwadzieścia pięć tuneli</strong> przecina farerskie skały. Trzy z nich biegną pod dnem fiordów.
 						<br><br>
-						<strong>Bakkafrost</strong> - największa firma w branży - odpowiada za ponad 80% całkowitej produkcji. Za nią plasują się Hiddenfjord i Mowi.
+						<strong>Pierwszy tunel</strong>, łączący osady Hvalba i Trongisvágur, został otwarty w 1963 roku. <em>Vágatunnilin</em> - <strong>pierwszy podmorski tunel</strong> - połączył w roku 2002 lotnisko z resztą archipelagu.
 						<br><br>
-						<span class="marker green">&nbsp;</span> Ocean Rainforest prowadzi innowacyjne <strong>uprawy wodorostów</strong> w farerskich fiordach. Firma hoduje brunatnice gatunku <em>Saccharina latissima</em> (morszczyn pęcherzykowaty) w dwóch morskich farmach na specjalnych zanurzonych w wodzie linach o łącznej długości 220 km. Zbierane przez cały rok wodorosty  przetwarzane są w Kaldbak.
+						W ostatnich latach jednopasmowe, nieoświetlone tunele (pamiętające pionierskie lata 60-te XX wieku) są zastępowane przez nowoczesne konstrukcje.
 						<br><br>
-						Trzecia farerska "plantacja" wodorostów - należąca do firmy <strong>TARI – Faroe Seaweed</strong> - znajduje się w Kaldbaksfjørður.
+						Dwudziestym piątym eksploatowany farerskim tunelem jest, otwarty w lipcu 2026 roku, <em>Dalstunnilin</em>.
 					</p>
 					<ul>
 						<!--<li><span class="marker black"></span><span lang="en">major towns</span><span lang="pl">główne miasta</span></li>-->
@@ -88,7 +88,7 @@
 						<strong lang="en">Research</strong><strong lang="pl">Opracowanie</strong>: Maciej Brencz @ farerskiekadry.pl
 					</p>
 					<p>
-						<strong lang="en">Data</strong><strong lang="pl">Dane</strong>: Umhvørvisstovan (~2020), Trap - The Faroe Islands<!-- OpenStreetMaps / foroyakort.fo--><!-- , Landsverk, Umhvørvisstovan, Strandfaraskip Landsins, SEV, OpenStreetMaps, rusan.fo--><!--, WikiData,, Visit Faroe Islands-->
+						<strong lang="en">Data</strong><strong lang="pl">Dane</strong>: <!--Umhvørvisstovan (~2020), Trap - The Faroe Islands-->Umhvørvisstovan, OpenStreetMaps, Wikipedia<!-- Umhvørvisstovan, Strandfaraskip Landsins, SEV, OpenStreetMaps, rusan.fo--><!--, WikiData,, Visit Faroe Islands-->
 					</p>
 				</div>
 
@@ -121,17 +121,58 @@
 
 				const coloursMapping = {
 					'red': '#d73027',
+					'yellow': '#ece96a',
 					'green': '#006837',
+					'dark-green': '#314238',
 					'orange': '#fdae61',
+					'blue': '#223a9a',
 					'black': '#000',
+					'grey': '#666',
 				};
 
 				let counts = [];
+                /** @type {Set<string>} */
+                let tunnels = new Set();
+
+                // main roads overlay
+                L.geoJSON(await fetchGeoJSON('/geojson/us-topo-topo_20-100-roads.geojson'), {
+                    pane: `markers-blue`,
+
+					/**
+					 @ts-check
+					 @see https://leafletjs.com/reference.html#geojson-filter
+					 @param feature {GeoFeature} */
+					filter: feature => {
+                        // https://gis.us.fo/arcgis/rest/services/topo/topo_20/MapServer/100
+                        return feature.properties.route_no;
+                        // return feature.properties.road_owner === 1; // Landsvegur
+                        // return feature.properties.road_surface === 1; // asfalt
+						// console.log('Road', feature.properties);
+                        // return true;
+                    },
+
+					style: feature => {
+                        // console.log('Road', feature.properties);
+
+                        return {
+                            color: '#bbb',
+                            weight: 1.5,
+							opacity: 0.5,
+                        }
+                    },
+				}).addTo(map);
 
 				// https://leafletjs.com/reference.html#geojson
 				/**/
-    			L.geoJSON(await fetchGeoJSON('/geojson/us-aling-us_aling-1-main.geojson'), {
-					pane: `markers-blue`, // so that the geojson layer is rendered and visible
+    			L.geoJSON(await fetchGeoJSON('/geojson/us-topo-topo_20-99-tunnels.geojson'), {
+					pane: `markers-black`, // so that the geojson layer is rendered and visible
+					/**
+					 @ts-check
+					 @see https://leafletjs.com/reference.html#geojson-filter
+					 @param feature {GeoFeature} */
+					filter: feature => {
+                        return typeof feature.properties.street_name == 'string';
+                    },
 					/**
 					 @ts-check
 					 @param feature {GeoFeature} */
@@ -157,24 +198,56 @@
 						console.log(colour, {name: feature.properties.name, distance: feature.properties.distance_km});
 						**/
 
-                        // "area_permit_type": "Laksa aling"
-						// "area_permit_type": "Tara aling"
-						// Taraaling - seeweed (3) / Laksaaling - salmon (33)
-                        const colour = feature.properties.area_permit_type === 'Laksa aling' ? 'red' : 'green';
+                        /**
+						 * Closed tunnels:
+						 *  - https://www.openstreetmap.org/way/34442329 - Gamli Árnafjarðartunnilin
+						 *  - https://www.openstreetmap.org/way/34440860 - Gamli Hvannasundstunnilin
+						 *  - https://www.openstreetmap.org/way/30099555 - Gamli Hvalbiartunnilin
+						 *
+						 * osmexp way 34442329
+						 * osmexp way 34440860
+						 * osmexp way 30099555
+                         */
+                        const year = feature.properties.construction_year;
+                        let colour = 'green';
 
-						counts[colour] = counts[colour] || 0;
-						counts[colour]++;
+                        if (year < 1980) {
+                            colour = 'red';
+                        }
+                        else if (year < 2000) {
+                            colour = 'blue';
+                        }
+                        else if (year < 2020) {
+                            colour = 'orange';
+                        }
+                        if (feature.properties.closed === 1) {
+                            colour = 'grey';
+                        }
 
-                        // https://gis.us.fo/arcgis/rest/services/topo/topo_20/MapServer/109
-						// WID ( type: esriFieldTypeDouble, alias: Width )
-                        // const weight = Math.min(feature.properties.WID || 1, 5);
-                        const weight = 2;
+                        // each tunnel counts just once
+						const tunnel_id = `${feature.properties.street_name} (${feature.properties.construction_year})`;
+                        if ( ! tunnels.has(tunnel_id)) {
+                            counts[colour] = counts[colour] || 0;
+                            counts[colour]++;
+
+	                        tunnels.add(tunnel_id);
+                        }
+
+                        const isClosed = feature.properties.closed === 1;
+
+                        console.log({
+							tunnel_name: feature.properties.street_name,
+							construction_year: feature.properties.construction_year,
+							isClosed,
+							colour
+                        });
 
 						// https://leafletjs.com/reference.html#path-option
 						return {
-							color: coloursMapping[colour] || 'black',
-							weight,
-							opacity: 0.8,
+							color: coloursMapping[colour],
+							dashArray: isClosed ? '1,5' : undefined,
+							weight: 4,
+							opacity: isClosed ? 0.4 : 0.9,
 						};
 					},
 					// add markers at both ends of the trail
@@ -190,8 +263,13 @@
         			}**/
 				}).addTo(map);
 
-				addLabel('red', 'Salmon farming', 'Łososie', counts['red']);
-                addLabel('green', 'Seaweed farming', 'Wodorosty', counts['green']);
+                console.dir('Tunnels', tunnels);
+
+				addLabel('red', 'Open before 1980', 'Otwarte przed 1980 r.', counts['red']);
+                addLabel('blue', 'Open 1980-1999', 'Otwarte 1980-1999', counts['blue']);
+                addLabel('orange', 'Open 2000-2019', 'Otwarte 2001-2019', counts['orange']);
+                addLabel('dark-green', 'Open after 2019', 'Otwarte po 2019 r.', counts['green']);
+                addLabel('black', 'Closed tunnels', 'Tunele zamknięte', counts['grey']);
                 // addLabel('red', 'Between 5 to 10 km', 'Od 5 do 10 km', counts['red']);
 				// addLabel('black', 'Over 15 km', 'Ponad 15 km', counts['black']);
 				// addLabel('blue', 'Stream', 'Strumień', counts['blue']);
@@ -370,6 +448,19 @@
 				/*font-size: 2.8em;*/
 				font-size: 2.4em;
 			}
+
+			legend ul {
+				font-size: 2.4em;
+				line-height: 2.2em;
+			}
+
+			legend ul .marker {
+				margin-top: -4px;
+			}
+
+			legend ul .tally {
+				font-size: 1.1em;
+            }
 
 			/**
 			 * Mountains

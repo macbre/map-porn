@@ -99,7 +99,7 @@ function addLabel(color, label_en, label_pl, count) {
 
 /**
  * @param {string} url 
- * @returns {string}
+ * @returns Promise<string>
  */
 async function fetchGeoJSON(url) {
     console.log(`Fetching GeoJSON from <${url}> ...`);
