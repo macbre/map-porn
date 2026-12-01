@@ -242,12 +242,21 @@ NO_PAGINATION = False
 # POLYGONS_TO_POINTS = False
 
 # https://gis.us.fo/arcgis/rest/services/topo/topo_20/MapServer/99
+# ARCGIS_SERVER = 'gis.us.fo'
+# FOLDER = 'topo'
+# SERVICE = 'topo_20'
+# MAP_ID = 99
+# PROPERTY_NAME = None
+# PROPERTY_VALUE = "tunnels"
+# POLYGONS_TO_POINTS = False
+
+# https://gis.us.fo/arcgis/rest/services/topo/topo_20/MapServer/103
 ARCGIS_SERVER = 'gis.us.fo'
 FOLDER = 'topo'
 SERVICE = 'topo_20'
-MAP_ID = 99
+MAP_ID = 103
 PROPERTY_NAME = None
-PROPERTY_VALUE = "tunnels"
+PROPERTY_VALUE = "roads"
 POLYGONS_TO_POINTS = False
 
 # TODO: https://gis.us.fo/arcgis/rest/services/annad/us_flogmyndir/MapServer
