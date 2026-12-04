@@ -250,13 +250,49 @@ NO_PAGINATION = False
 # PROPERTY_VALUE = "tunnels"
 # POLYGONS_TO_POINTS = False
 
-# https://gis.us.fo/arcgis/rest/services/topo/topo_20/MapServer/103
+# https://gis.us.fo/arcgis/rest/services/topo/topo_2git0/MapServer/100
+# ARCGIS_SERVER = 'gis.us.fo'
+# FOLDER = 'topo'
+# SERVICE = 'topo_20'
+# MAP_ID = 100
+# PROPERTY_NAME = None
+# PROPERTY_VALUE = "roads"
+# POLYGONS_TO_POINTS = False
+
+# https://gis.us.fo/arcgis/rest/services/topo/topo_20/MapServer/132
+# ARCGIS_SERVER = 'gis.us.fo'
+# FOLDER = 'topo'
+# SERVICE = 'topo_20'
+# MAP_ID = 132
+# PROPERTY_NAME = None
+# PROPERTY_VALUE = "sports_ground"
+# POLYGONS_TO_POINTS = False
+
+# https://gis.us.fo/arcgis/rest/services/topo/topo_20/MapServer/104
+# ARCGIS_SERVER = 'gis.us.fo'
+# FOLDER = 'topo'
+# SERVICE = 'topo_20'
+# MAP_ID = 104
+# PROPERTY_NAME = None
+# PROPERTY_VALUE = "under_construction"
+# POLYGONS_TO_POINTS = False
+
+# https://gis.us.fo/arcgis/rest/services/topo/topo_20/MapServer/106
+# ARCGIS_SERVER = 'gis.us.fo'
+# FOLDER = 'topo'
+# SERVICE = 'topo_20'
+# MAP_ID = 106
+# PROPERTY_NAME = None
+# PROPERTY_VALUE = "natural_pool"
+# POLYGONS_TO_POINTS = False
+
+# https://gis.us.fo/arcgis/rest/services/topo/topo_20/MapServer/111
 ARCGIS_SERVER = 'gis.us.fo'
 FOLDER = 'topo'
 SERVICE = 'topo_20'
-MAP_ID = 100
+MAP_ID = 111
 PROPERTY_NAME = None
-PROPERTY_VALUE = "roads"
+PROPERTY_VALUE = "racetrack"
 POLYGONS_TO_POINTS = False
 
 # TODO: https://gis.us.fo/arcgis/rest/services/annad/us_flogmyndir/MapServer

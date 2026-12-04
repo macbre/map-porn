@@ -1,0 +1,1921 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": 7221,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -6.577270523674777,
+      62.21890709733855
+     ],
+     [
+      -6.576984299257908,
+      62.2186533333941
+     ],
+     [
+      -6.576801809656402,
+      62.21853024329476
+     ],
+     [
+      -6.576706395529132,
+      62.21846845431939
+     ],
+     [
+      -6.5766458378024835,
+      62.21839613827024
+     ],
+     [
+      -6.576663033595635,
+      62.218289119279895
+     ],
+     [
+      -6.576758491545516,
+      62.21821625458516
+     ],
+     [
+      -6.576965802874222,
+      62.21814534434558
+     ],
+     [
+      -6.577095658185671,
+      62.21813335818823
+     ],
+     [
+      -6.577266520035675,
+      62.218139382362125
+     ],
+     [
+      -6.579562068545752,
+      62.218411802491424
+     ],
+     [
+      -6.582330152941099,
+      62.2187254222783
+     ],
+     [
+      -6.583038170338597,
+      62.21881354065713
+     ],
+     [
+      -6.5838833396095024,
+      62.21897515647432
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 7221,
+    "feature_id": "US-8120",
+    "topomap_symb_class": "4",
+    "road_type": 90,
+    "road_surface": null,
+    "road_width": null,
+    "recommended_speed": null,
+    "max_weight": null,
+    "max_weight_exception": null,
+    "oneway": null,
+    "roundabout": null,
+    "tunnel": null,
+    "toll": null,
+    "restricted_access": null,
+    "road_owner": null,
+    "construction_year": null,
+    "street_id": 3467,
+    "street_name": "\u00c1 Fossum",
+    "designation": null,
+    "route_no": null,
+    "zip": 700,
+    "city": "Klaksv\u00edk",
+    "municipality_no": 5,
+    "municipality": "Klaksv\u00edkar",
+    "collection_type": null,
+    "aircraft": null,
+    "image_year": null,
+    "image_gsd": null,
+    "collection_date": 1790242301000,
+    "collected_by": "KORT",
+    "modified_date": 1790294410000,
+    "modified_by": "US_SCRIPT",
+    "imported_from_usgis_db": null,
+    "imported_from_usgis": 1792990135000,
+    "stairs": null,
+    "road_status": 2,
+    "start_date": null,
+    "end_date": null,
+    "landsvegur": null,
+    "road_elevation_type": null,
+    "public_comment": null,
+    "us_internal_comment": null,
+    "data_owner": "us",
+    "collection_year": null,
+    "shape.STLength()": 473.47606413464246,
+    "feature_id_OLD": 124071,
+    "speed_limit": null,
+    "from_elevation_level": null,
+    "under_construction": null,
+    "travel_direction": "B",
+    "to_elevation_level": null
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 7226,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -6.578275145809418,
+      62.21894042231782
+     ],
+     [
+      -6.578351994060494,
+      62.21874178452201
+     ],
+     [
+      -6.577473419423329,
+      62.21863175314829
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 7226,
+    "feature_id": "US-8120",
+    "topomap_symb_class": "4",
+    "road_type": 90,
+    "road_surface": 1,
+    "road_width": null,
+    "recommended_speed": null,
+    "max_weight": null,
+    "max_weight_exception": null,
+    "oneway": null,
+    "roundabout": null,
+    "tunnel": null,
+    "toll": null,
+    "restricted_access": null,
+    "road_owner": null,
+    "construction_year": null,
+    "street_id": 3466,
+    "street_name": "T\u00edtlingst\u00fan",
+    "designation": null,
+    "route_no": null,
+    "zip": 700,
+    "city": "Klaksv\u00edk",
+    "municipality_no": 5,
+    "municipality": "Klaksv\u00edkar",
+    "collection_type": null,
+    "aircraft": null,
+    "image_year": null,
+    "image_gsd": null,
+    "collection_date": 1790242301000,
+    "collected_by": "KORT",
+    "modified_date": 1790294410000,
+    "modified_by": "US_SCRIPT",
+    "imported_from_usgis_db": null,
+    "imported_from_usgis": 1792990135000,
+    "stairs": null,
+    "road_status": 2,
+    "start_date": null,
+    "end_date": null,
+    "landsvegur": null,
+    "road_elevation_type": null,
+    "public_comment": null,
+    "us_internal_comment": null,
+    "data_owner": "us",
+    "collection_year": null,
+    "shape.STLength()": 69.81827126298252,
+    "feature_id_OLD": 124076,
+    "speed_limit": null,
+    "from_elevation_level": null,
+    "under_construction": null,
+    "travel_direction": "B",
+    "to_elevation_level": null
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 7227,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -6.579490582823544,
+      62.21907481348744
+     ],
+     [
+      -6.579585016147342,
+      62.218882629930064
+     ],
+     [
+      -6.580252486424513,
+      62.21895174866192
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 7227,
+    "feature_id": "US-8120",
+    "topomap_symb_class": "4",
+    "road_type": 90,
+    "road_surface": 1,
+    "road_width": null,
+    "recommended_speed": null,
+    "max_weight": null,
+    "max_weight_exception": null,
+    "oneway": null,
+    "roundabout": null,
+    "tunnel": null,
+    "toll": null,
+    "restricted_access": null,
+    "road_owner": null,
+    "construction_year": null,
+    "street_id": 3467,
+    "street_name": "Starat\u00fan",
+    "designation": null,
+    "route_no": null,
+    "zip": 700,
+    "city": "Klaksv\u00edk",
+    "municipality_no": 5,
+    "municipality": "Klaksv\u00edkar",
+    "collection_type": null,
+    "aircraft": null,
+    "image_year": null,
+    "image_gsd": null,
+    "collection_date": 1790242301000,
+    "collected_by": "KORT",
+    "modified_date": 1790294410000,
+    "modified_by": "US_SCRIPT",
+    "imported_from_usgis_db": null,
+    "imported_from_usgis": 1792990135000,
+    "stairs": null,
+    "road_status": 2,
+    "start_date": null,
+    "end_date": null,
+    "landsvegur": null,
+    "road_elevation_type": null,
+    "public_comment": null,
+    "us_internal_comment": null,
+    "data_owner": "us",
+    "collection_year": null,
+    "shape.STLength()": 57.54226726844255,
+    "feature_id_OLD": 124077,
+    "speed_limit": null,
+    "from_elevation_level": null,
+    "under_construction": null,
+    "travel_direction": "B",
+    "to_elevation_level": null
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 7228,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -6.581123775193129,
+      62.2192668654485
+     ],
+     [
+      -6.581269939790351,
+      62.21917960216576
+     ],
+     [
+      -6.581515807762608,
+      62.21907186949288
+     ],
+     [
+      -6.582141610849186,
+      62.2193824077267
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 7228,
+    "feature_id": "US-8120",
+    "topomap_symb_class": "4",
+    "road_type": 90,
+    "road_surface": 1,
+    "road_width": null,
+    "recommended_speed": null,
+    "max_weight": null,
+    "max_weight_exception": null,
+    "oneway": null,
+    "roundabout": null,
+    "tunnel": null,
+    "toll": null,
+    "restricted_access": null,
+    "road_owner": null,
+    "construction_year": null,
+    "street_id": 3469,
+    "street_name": "Tjaldursteigur",
+    "designation": null,
+    "route_no": null,
+    "zip": 700,
+    "city": "Klaksv\u00edk",
+    "municipality_no": 5,
+    "municipality": "Klaksv\u00edkar",
+    "collection_type": null,
+    "aircraft": null,
+    "image_year": null,
+    "image_gsd": null,
+    "collection_date": 1790242301000,
+    "collected_by": "KORT",
+    "modified_date": 1790294410000,
+    "modified_by": "US_SCRIPT",
+    "imported_from_usgis_db": null,
+    "imported_from_usgis": 1792990135000,
+    "stairs": null,
+    "road_status": 2,
+    "start_date": null,
+    "end_date": null,
+    "landsvegur": null,
+    "road_elevation_type": null,
+    "public_comment": null,
+    "us_internal_comment": null,
+    "data_owner": "us",
+    "collection_year": null,
+    "shape.STLength()": 77.40278620578121,
+    "feature_id_OLD": 124078,
+    "speed_limit": null,
+    "from_elevation_level": null,
+    "under_construction": null,
+    "travel_direction": "B",
+    "to_elevation_level": null
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 7229,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -6.58164307724015,
+      62.21947432356526
+     ],
+     [
+      -6.581084677060905,
+      62.219754970071484
+     ],
+     [
+      -6.580648626654561,
+      62.219582552748534
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 7229,
+    "feature_id": "US-8120",
+    "topomap_symb_class": "4",
+    "road_type": 90,
+    "road_surface": 1,
+    "road_width": null,
+    "recommended_speed": null,
+    "max_weight": null,
+    "max_weight_exception": null,
+    "oneway": null,
+    "roundabout": null,
+    "tunnel": null,
+    "toll": null,
+    "restricted_access": null,
+    "road_owner": null,
+    "construction_year": null,
+    "street_id": 3470,
+    "street_name": "M\u00fdrisn\u00edpul\u00e1g",
+    "designation": null,
+    "route_no": null,
+    "zip": 700,
+    "city": "Klaksv\u00edk",
+    "municipality_no": 5,
+    "municipality": "Klaksv\u00edkar",
+    "collection_type": null,
+    "aircraft": null,
+    "image_year": null,
+    "image_gsd": null,
+    "collection_date": 1790242301000,
+    "collected_by": "KORT",
+    "modified_date": 1790294410000,
+    "modified_by": "US_SCRIPT",
+    "imported_from_usgis_db": null,
+    "imported_from_usgis": 1792990135000,
+    "stairs": null,
+    "road_status": 2,
+    "start_date": null,
+    "end_date": null,
+    "landsvegur": null,
+    "road_elevation_type": null,
+    "public_comment": null,
+    "us_internal_comment": null,
+    "data_owner": "us",
+    "collection_year": null,
+    "shape.STLength()": 72.41497979536663,
+    "feature_id_OLD": 124079,
+    "speed_limit": null,
+    "from_elevation_level": null,
+    "under_construction": null,
+    "travel_direction": "B",
+    "to_elevation_level": null
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 7230,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -6.578060429422835,
+      62.21823360241699
+     ],
+     [
+      -6.578071973452068,
+      62.21794634962977
+     ],
+     [
+      -6.577993265150844,
+      62.21785273521551
+     ],
+     [
+      -6.577857341188085,
+      62.21778548629595
+     ],
+     [
+      -6.577693726975055,
+      62.21774075764197
+     ],
+     [
+      -6.577515762660198,
+      62.217668465152585
+     ],
+     [
+      -6.57613594078503,
+      62.216845844333406
+     ],
+     [
+      -6.575921834318876,
+      62.21676721024722
+     ],
+     [
+      -6.575533941772928,
+      62.21665102782294
+     ],
+     [
+      -6.575199860654885,
+      62.21651663233615
+     ],
+     [
+      -6.574476672296734,
+      62.21603689030666
+     ],
+     [
+      -6.573646921181173,
+      62.21546083227514
+     ],
+     [
+      -6.573077030252589,
+      62.2150487446989
+     ],
+     [
+      -6.57233393091743,
+      62.214528137438386
+     ],
+     [
+      -6.57218660420895,
+      62.2144053022943
+     ],
+     [
+      -6.5719804450138275,
+      62.214195149321895
+     ],
+     [
+      -6.57148787502253,
+      62.21364905254907
+     ],
+     [
+      -6.570863054319109,
+      62.21293976190633
+     ],
+     [
+      -6.57035168891778,
+      62.21212607407839
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 7230,
+    "feature_id": "US-8120",
+    "topomap_symb_class": "4",
+    "road_type": 90,
+    "road_surface": null,
+    "road_width": null,
+    "recommended_speed": null,
+    "max_weight": null,
+    "max_weight_exception": null,
+    "oneway": null,
+    "roundabout": null,
+    "tunnel": null,
+    "toll": null,
+    "restricted_access": null,
+    "road_owner": null,
+    "construction_year": null,
+    "street_id": 3474,
+    "street_name": "\u00dati \u00e1 Fl\u00f8tum",
+    "designation": null,
+    "route_no": null,
+    "zip": 700,
+    "city": "Klaksv\u00edk",
+    "municipality_no": 5,
+    "municipality": "Klaksv\u00edkar",
+    "collection_type": null,
+    "aircraft": null,
+    "image_year": null,
+    "image_gsd": null,
+    "collection_date": 1790242301000,
+    "collected_by": "KORT",
+    "modified_date": 1790294410000,
+    "modified_by": "US_SCRIPT",
+    "imported_from_usgis_db": null,
+    "imported_from_usgis": 1792990135000,
+    "stairs": null,
+    "road_status": 2,
+    "start_date": null,
+    "end_date": null,
+    "landsvegur": null,
+    "road_elevation_type": null,
+    "public_comment": null,
+    "us_internal_comment": null,
+    "data_owner": "us",
+    "collection_year": null,
+    "shape.STLength()": 807.8099073365229,
+    "feature_id_OLD": 124080,
+    "speed_limit": null,
+    "from_elevation_level": null,
+    "under_construction": null,
+    "travel_direction": "B",
+    "to_elevation_level": null
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 11287,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -6.773723397940911,
+      61.99258190210534
+     ],
+     [
+      -6.773734996861197,
+      61.99243865548485
+     ],
+     [
+      -6.773727874188013,
+      61.99236785166193
+     ],
+     [
+      -6.773674934349077,
+      61.99227417966567
+     ],
+     [
+      -6.773605538700383,
+      61.99216951679464
+     ],
+     [
+      -6.773508337610276,
+      61.99208026575953
+     ],
+     [
+      -6.773344991107737,
+      61.991949826751174
+     ],
+     [
+      -6.773018263651009,
+      61.9916689333922
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 11287,
+    "feature_id": "TK-004070",
+    "topomap_symb_class": "6",
+    "road_type": 80,
+    "road_surface": 1,
+    "road_width": null,
+    "recommended_speed": 50,
+    "max_weight": null,
+    "max_weight_exception": null,
+    "oneway": null,
+    "roundabout": null,
+    "tunnel": null,
+    "toll": null,
+    "restricted_access": 0,
+    "road_owner": null,
+    "construction_year": 2024,
+    "street_id": 1601,
+    "street_name": "Glyvursvegur",
+    "designation": null,
+    "route_no": null,
+    "zip": 160,
+    "city": "Argir",
+    "municipality_no": 29,
+    "municipality": "T\u00f3rshavnar",
+    "collection_type": "myndakort",
+    "aircraft": "drona",
+    "image_year": 2024,
+    "image_gsd": 5,
+    "collection_date": 1792851046000,
+    "collected_by": "KORT",
+    "modified_date": 1792976412000,
+    "modified_by": "US_SCRIPT",
+    "imported_from_usgis_db": null,
+    "imported_from_usgis": 1792990135000,
+    "stairs": null,
+    "road_status": 2,
+    "start_date": null,
+    "end_date": null,
+    "landsvegur": null,
+    "road_elevation_type": null,
+    "public_comment": null,
+    "us_internal_comment": null,
+    "data_owner": "tk",
+    "collection_year": null,
+    "shape.STLength()": 110.62305869422153,
+    "feature_id_OLD": 132627,
+    "speed_limit": 50,
+    "from_elevation_level": null,
+    "under_construction": null,
+    "travel_direction": "B",
+    "to_elevation_level": null
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 11288,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -6.773018263651009,
+      61.9916689333922
+     ],
+     [
+      -6.772449722387969,
+      61.99122694752814
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 11288,
+    "feature_id": "TK-004071",
+    "topomap_symb_class": "6",
+    "road_type": 80,
+    "road_surface": 1,
+    "road_width": null,
+    "recommended_speed": 50,
+    "max_weight": null,
+    "max_weight_exception": null,
+    "oneway": null,
+    "roundabout": null,
+    "tunnel": null,
+    "toll": null,
+    "restricted_access": 0,
+    "road_owner": 2,
+    "construction_year": 2024,
+    "street_id": 1601,
+    "street_name": "Glyvursvegur",
+    "designation": null,
+    "route_no": null,
+    "zip": 160,
+    "city": "Argir",
+    "municipality_no": 29,
+    "municipality": "T\u00f3rshavnar",
+    "collection_type": "myndakort",
+    "aircraft": "drona",
+    "image_year": 2024,
+    "image_gsd": 5,
+    "collection_date": 1792851046000,
+    "collected_by": "KORT",
+    "modified_date": 1792976412000,
+    "modified_by": "US_SCRIPT",
+    "imported_from_usgis_db": null,
+    "imported_from_usgis": 1792990135000,
+    "stairs": null,
+    "road_status": 2,
+    "start_date": null,
+    "end_date": null,
+    "landsvegur": null,
+    "road_elevation_type": null,
+    "public_comment": null,
+    "us_internal_comment": null,
+    "data_owner": "tk",
+    "collection_year": null,
+    "shape.STLength()": 57.569531144521235,
+    "feature_id_OLD": 132628,
+    "speed_limit": 50,
+    "from_elevation_level": null,
+    "under_construction": null,
+    "travel_direction": "B",
+    "to_elevation_level": null
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 11289,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -6.772449722387969,
+      61.99122694752814
+     ],
+     [
+      -6.77206818149949,
+      61.99092005272022
+     ],
+     [
+      -6.771845625741291,
+      61.99076769371
+     ],
+     [
+      -6.771633583080148,
+      61.990664481257696
+     ],
+     [
+      -6.771472963910361,
+      61.99060764732657
+     ],
+     [
+      -6.771259878785348,
+      61.99052731542798
+     ],
+     [
+      -6.771064334497494,
+      61.99044972766285
+     ],
+     [
+      -6.770917799773594,
+      61.99036958449628
+     ],
+     [
+      -6.770638290169261,
+      61.99013480826256
+     ],
+     [
+      -6.770278268892797,
+      61.98982464391177
+     ],
+     [
+      -6.770023805276852,
+      61.989611893874475
+     ],
+     [
+      -6.769778431121979,
+      61.98940472506931
+     ],
+     [
+      -6.769539488283795,
+      61.98921123647299
+     ],
+     [
+      -6.769475061381864,
+      61.98915267463494
+     ],
+     [
+      -6.769433212616782,
+      61.98908382467247
+     ],
+     [
+      -6.7694065015543705,
+      61.98901188757067
+     ],
+     [
+      -6.7693814586545695,
+      61.988893944898365
+     ],
+     [
+      -6.769358899086834,
+      61.988723063382956
+     ],
+     [
+      -6.769333718062331,
+      61.98851127836198
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 11289,
+    "feature_id": "TK-004072",
+    "topomap_symb_class": "6",
+    "road_type": 80,
+    "road_surface": 1,
+    "road_width": null,
+    "recommended_speed": 50,
+    "max_weight": null,
+    "max_weight_exception": null,
+    "oneway": null,
+    "roundabout": null,
+    "tunnel": null,
+    "toll": null,
+    "restricted_access": 0,
+    "road_owner": 2,
+    "construction_year": 2024,
+    "street_id": 1601,
+    "street_name": "Glyvursvegur",
+    "designation": null,
+    "route_no": null,
+    "zip": 160,
+    "city": "Argir",
+    "municipality_no": 29,
+    "municipality": "T\u00f3rshavnar",
+    "collection_type": "myndakort",
+    "aircraft": "drona",
+    "image_year": 2024,
+    "image_gsd": 5,
+    "collection_date": 1792851046000,
+    "collected_by": "KORT",
+    "modified_date": 1792976412000,
+    "modified_by": "US_SCRIPT",
+    "imported_from_usgis_db": null,
+    "imported_from_usgis": 1792990135000,
+    "stairs": null,
+    "road_status": 2,
+    "start_date": null,
+    "end_date": null,
+    "landsvegur": null,
+    "road_elevation_type": null,
+    "public_comment": null,
+    "us_internal_comment": null,
+    "data_owner": "tk",
+    "collection_year": null,
+    "shape.STLength()": 353.58850374535706,
+    "feature_id_OLD": 132629,
+    "speed_limit": 50,
+    "from_elevation_level": null,
+    "under_construction": null,
+    "travel_direction": "B",
+    "to_elevation_level": null
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 11290,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -6.772449722387969,
+      61.99122694752814
+     ],
+     [
+      -6.772705472757621,
+      61.991154021438994
+     ],
+     [
+      -6.7728630901997535,
+      61.991119646710565
+     ],
+     [
+      -6.772989178742488,
+      61.99110260963622
+     ],
+     [
+      -6.7731213299037165,
+      61.99110494811778
+     ],
+     [
+      -6.773241760799827,
+      61.9911169478737
+     ],
+     [
+      -6.77340243042736,
+      61.99115382865315
+     ],
+     [
+      -6.773597183038679,
+      61.991222907525994
+     ],
+     [
+      -6.773796889283623,
+      61.99129495824666
+     ],
+     [
+      -6.774025607480229,
+      61.99137131708283
+     ],
+     [
+      -6.774485170846919,
+      61.991518748213764
+     ],
+     [
+      -6.774854441523831,
+      61.99162893008145
+     ],
+     [
+      -6.775151114055524,
+      61.99171108493192
+     ],
+     [
+      -6.775656108787808,
+      61.99183196654375
+     ],
+     [
+      -6.776625933492551,
+      61.99205322717576
+     ],
+     [
+      -6.776976117147861,
+      61.99213286270662
+     ],
+     [
+      -6.777276864420119,
+      61.99218008353076
+     ],
+     [
+      -6.777470492107695,
+      61.99220286089215
+     ],
+     [
+      -6.777872011935484,
+      61.99223766121137
+     ],
+     [
+      -6.778299958482413,
+      61.992258682308574
+     ],
+     [
+      -6.779407197424855,
+      61.992325533401136
+     ],
+     [
+      -6.779892331301473,
+      61.99235302408581
+     ],
+     [
+      -6.780209232952453,
+      61.9923834167798
+     ],
+     [
+      -6.780447166711718,
+      61.992421787580646
+     ],
+     [
+      -6.780687088187517,
+      61.992473554456105
+     ],
+     [
+      -6.780934850710049,
+      61.99254943258583
+     ],
+     [
+      -6.781373003343553,
+      61.99269637787438
+     ],
+     [
+      -6.78192492640422,
+      61.99288183428268
+     ],
+     [
+      -6.782109337260846,
+      61.992943292913
+     ],
+     [
+      -6.7822896114809375,
+      61.992999641559216
+     ],
+     [
+      -6.782417507559637,
+      61.99302850680142
+     ],
+     [
+      -6.782560518490399,
+      61.993049420539116
+     ],
+     [
+      -6.782705139929428,
+      61.99305647288942
+     ],
+     [
+      -6.7833822876406265,
+      61.993069977885334
+     ],
+     [
+      -6.784243132692383,
+      61.99307985815827
+     ],
+     [
+      -6.784403613627758,
+      61.99309287741
+     ],
+     [
+      -6.784795694285732,
+      61.993147988282765
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 11290,
+    "feature_id": "TK-004073",
+    "topomap_symb_class": "6",
+    "road_type": 90,
+    "road_surface": 1,
+    "road_width": null,
+    "recommended_speed": 30,
+    "max_weight": null,
+    "max_weight_exception": null,
+    "oneway": null,
+    "roundabout": null,
+    "tunnel": null,
+    "toll": null,
+    "restricted_access": 0,
+    "road_owner": 2,
+    "construction_year": 2024,
+    "street_id": 3488,
+    "street_name": "Elspug\u00f8ta",
+    "designation": null,
+    "route_no": null,
+    "zip": 160,
+    "city": "Argir",
+    "municipality_no": 29,
+    "municipality": "T\u00f3rshavnar",
+    "collection_type": "myndakort",
+    "aircraft": "drona",
+    "image_year": 2024,
+    "image_gsd": 5,
+    "collection_date": 1792851046000,
+    "collected_by": "KORT",
+    "modified_date": 1792976412000,
+    "modified_by": "US_SCRIPT",
+    "imported_from_usgis_db": null,
+    "imported_from_usgis": 1792990135000,
+    "stairs": null,
+    "road_status": 2,
+    "start_date": null,
+    "end_date": null,
+    "landsvegur": null,
+    "road_elevation_type": null,
+    "public_comment": null,
+    "us_internal_comment": null,
+    "data_owner": "tk",
+    "collection_year": null,
+    "shape.STLength()": 706.8953669433115,
+    "feature_id_OLD": 132630,
+    "speed_limit": 30,
+    "from_elevation_level": null,
+    "under_construction": null,
+    "travel_direction": "B",
+    "to_elevation_level": null
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 11291,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -6.771472963910361,
+      61.99060764732657
+     ],
+     [
+      -6.771384131960989,
+      61.99063477646734
+     ],
+     [
+      -6.771314837771567,
+      61.99067135954521
+     ],
+     [
+      -6.7712500803712645,
+      61.990719735477256
+     ],
+     [
+      -6.77122396661328,
+      61.990771333882
+     ],
+     [
+      -6.7712385149826515,
+      61.99081897649601
+     ],
+     [
+      -6.771366361371383,
+      61.99094700587165
+     ],
+     [
+      -6.771780049745335,
+      61.99132867641576
+     ],
+     [
+      -6.772138824508073,
+      61.99167685356443
+     ],
+     [
+      -6.772564338149767,
+      61.99206372603559
+     ],
+     [
+      -6.772827439347656,
+      61.992322407825675
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 11291,
+    "feature_id": "TK-004074",
+    "topomap_symb_class": "6",
+    "road_type": 80,
+    "road_surface": 1,
+    "road_width": null,
+    "recommended_speed": 50,
+    "max_weight": null,
+    "max_weight_exception": null,
+    "oneway": null,
+    "roundabout": null,
+    "tunnel": null,
+    "toll": null,
+    "restricted_access": 0,
+    "road_owner": 2,
+    "construction_year": 2024,
+    "street_id": 1601,
+    "street_name": "Glyvursvegur",
+    "designation": null,
+    "route_no": null,
+    "zip": 160,
+    "city": "Argir",
+    "municipality_no": 29,
+    "municipality": "T\u00f3rshavnar",
+    "collection_type": "myndakort",
+    "aircraft": "drona",
+    "image_year": 2024,
+    "image_gsd": 5,
+    "collection_date": 1792851046000,
+    "collected_by": "KORT",
+    "modified_date": 1792976412000,
+    "modified_by": "US_SCRIPT",
+    "imported_from_usgis_db": null,
+    "imported_from_usgis": 1792990135000,
+    "stairs": null,
+    "road_status": 2,
+    "start_date": null,
+    "end_date": null,
+    "landsvegur": null,
+    "road_elevation_type": null,
+    "public_comment": null,
+    "us_internal_comment": null,
+    "data_owner": "tk",
+    "collection_year": null,
+    "shape.STLength()": 215.78197643135007,
+    "feature_id_OLD": 132631,
+    "speed_limit": 50,
+    "from_elevation_level": null,
+    "under_construction": null,
+    "travel_direction": "B",
+    "to_elevation_level": null
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 11294,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -6.773018263651009,
+      61.9916689333922
+     ],
+     [
+      -6.773156899499802,
+      61.99160994263055
+     ],
+     [
+      -6.773278721081287,
+      61.99160493502326
+     ],
+     [
+      -6.773483971653549,
+      61.99167674610913
+     ],
+     [
+      -6.774208036462743,
+      61.99202801163223
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 11294,
+    "feature_id": "TK-004078",
+    "topomap_symb_class": "6",
+    "road_type": 80,
+    "road_surface": 1,
+    "road_width": null,
+    "recommended_speed": 50,
+    "max_weight": null,
+    "max_weight_exception": null,
+    "oneway": null,
+    "roundabout": null,
+    "tunnel": null,
+    "toll": null,
+    "restricted_access": 0,
+    "road_owner": 2,
+    "construction_year": 2024,
+    "street_id": 1601,
+    "street_name": "Glyvursvegur",
+    "designation": null,
+    "route_no": null,
+    "zip": 160,
+    "city": "Argir",
+    "municipality_no": 29,
+    "municipality": "T\u00f3rshavnar",
+    "collection_type": "myndakort",
+    "aircraft": "drona",
+    "image_year": 2024,
+    "image_gsd": 5,
+    "collection_date": 1792851046000,
+    "collected_by": "KORT",
+    "modified_date": 1792976412000,
+    "modified_by": "US_SCRIPT",
+    "imported_from_usgis_db": null,
+    "imported_from_usgis": 1792990135000,
+    "stairs": null,
+    "road_status": 2,
+    "start_date": null,
+    "end_date": null,
+    "landsvegur": null,
+    "road_elevation_type": null,
+    "public_comment": null,
+    "us_internal_comment": null,
+    "data_owner": "tk",
+    "collection_year": null,
+    "shape.STLength()": 84.13849856396286,
+    "feature_id_OLD": 132634,
+    "speed_limit": 50,
+    "from_elevation_level": null,
+    "under_construction": null,
+    "travel_direction": "B",
+    "to_elevation_level": null
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 11354,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -6.784922449596861,
+      62.01312913950659
+     ],
+     [
+      -6.784401549036529,
+      62.01349089153112
+     ],
+     [
+      -6.784122878075744,
+      62.01340917628152
+     ],
+     [
+      -6.783728627440761,
+      62.01337470937588
+     ],
+     [
+      -6.783506017232568,
+      62.01325639223073
+     ],
+     [
+      -6.7834135416169765,
+      62.01310489348457
+     ],
+     [
+      -6.783076821910117,
+      62.013049076933726
+     ],
+     [
+      -6.7829678419225745,
+      62.012983890581566
+     ],
+     [
+      -6.7829676821386995,
+      62.01290171673215
+     ],
+     [
+      -6.7830366703715015,
+      62.012781755496654
+     ],
+     [
+      -6.783177065512738,
+      62.01264017481788
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 11354,
+    "feature_id": "TK-004143",
+    "topomap_symb_class": "7",
+    "road_type": 97,
+    "road_surface": 1,
+    "road_width": null,
+    "recommended_speed": 15,
+    "max_weight": null,
+    "max_weight_exception": null,
+    "oneway": null,
+    "roundabout": null,
+    "tunnel": null,
+    "toll": null,
+    "restricted_access": 1,
+    "road_owner": 3,
+    "construction_year": 2025,
+    "street_id": 3475,
+    "street_name": "Dalab\u00fa",
+    "designation": null,
+    "route_no": null,
+    "zip": 100,
+    "city": "T\u00f3rshavn",
+    "municipality_no": 29,
+    "municipality": "T\u00f3rshavnar",
+    "collection_type": "myndakort",
+    "aircraft": "drona",
+    "image_year": 2024,
+    "image_gsd": 5,
+    "collection_date": 1792851046000,
+    "collected_by": "KORT",
+    "modified_date": 1792976412000,
+    "modified_by": "US_SCRIPT",
+    "imported_from_usgis_db": null,
+    "imported_from_usgis": 1792990135000,
+    "stairs": null,
+    "road_status": 2,
+    "start_date": 1748736000000,
+    "end_date": null,
+    "landsvegur": null,
+    "road_elevation_type": null,
+    "public_comment": null,
+    "us_internal_comment": null,
+    "data_owner": "tk",
+    "collection_year": null,
+    "shape.STLength()": 190.40653656051506,
+    "feature_id_OLD": 132694,
+    "speed_limit": 50,
+    "from_elevation_level": null,
+    "under_construction": null,
+    "travel_direction": "B",
+    "to_elevation_level": null
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 11355,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -6.784401549036529,
+      62.01349089153112
+     ],
+     [
+      -6.784266712259155,
+      62.013592424400954
+     ],
+     [
+      -6.784206421924028,
+      62.013665438721716
+     ],
+     [
+      -6.784146592743283,
+      62.013758542840186
+     ],
+     [
+      -6.784083777621433,
+      62.01385706365289
+     ],
+     [
+      -6.784138290820502,
+      62.01394519788854
+     ],
+     [
+      -6.784136987443923,
+      62.01400321168572
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 11355,
+    "feature_id": "TK-004144",
+    "topomap_symb_class": "12",
+    "road_type": 110,
+    "road_surface": 5,
+    "road_width": null,
+    "recommended_speed": 10,
+    "max_weight": null,
+    "max_weight_exception": null,
+    "oneway": null,
+    "roundabout": null,
+    "tunnel": null,
+    "toll": null,
+    "restricted_access": 0,
+    "road_owner": 2,
+    "construction_year": 2025,
+    "street_id": null,
+    "street_name": null,
+    "designation": null,
+    "route_no": null,
+    "zip": 100,
+    "city": "T\u00f3rshavn",
+    "municipality_no": 29,
+    "municipality": "T\u00f3rshavnar",
+    "collection_type": "myndakort",
+    "aircraft": "drona",
+    "image_year": 2024,
+    "image_gsd": 5,
+    "collection_date": 1792851046000,
+    "collected_by": "KORT",
+    "modified_date": 1792976412000,
+    "modified_by": "US_SCRIPT",
+    "imported_from_usgis_db": null,
+    "imported_from_usgis": 1792990135000,
+    "stairs": null,
+    "road_status": 2,
+    "start_date": 1748736000000,
+    "end_date": null,
+    "landsvegur": null,
+    "road_elevation_type": null,
+    "public_comment": null,
+    "us_internal_comment": null,
+    "data_owner": "tk",
+    "collection_year": null,
+    "shape.STLength()": 61.0620289331723,
+    "feature_id_OLD": 132695,
+    "speed_limit": 10,
+    "from_elevation_level": null,
+    "under_construction": null,
+    "travel_direction": "B",
+    "to_elevation_level": null
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 11621,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -6.810598492931385,
+      61.997786040100635
+     ],
+     [
+      -6.811229792753723,
+      61.99773719619961
+     ],
+     [
+      -6.811898280580197,
+      61.99766858754592
+     ],
+     [
+      -6.812136105864377,
+      61.997650865171
+     ],
+     [
+      -6.812715824238783,
+      61.99765894642889
+     ],
+     [
+      -6.813303245044704,
+      61.99760483773795
+     ],
+     [
+      -6.8144699416946315,
+      61.99750151068832
+     ],
+     [
+      -6.8148465650238,
+      61.997462161895996
+     ],
+     [
+      -6.815022868641021,
+      61.99742794540893
+     ],
+     [
+      -6.815362446205333,
+      61.997345029782224
+     ],
+     [
+      -6.815639661228504,
+      61.99729463454106
+     ],
+     [
+      -6.816121849873733,
+      61.99723398849376
+     ],
+     [
+      -6.816587181052441,
+      61.997198458662425
+     ],
+     [
+      -6.8172271427256845,
+      61.997128505296835
+     ],
+     [
+      -6.8176505621973185,
+      61.99706464064968
+     ],
+     [
+      -6.8178224591650585,
+      61.997052222488776
+     ],
+     [
+      -6.818402127039546,
+      61.997045390265924
+     ],
+     [
+      -6.819407201228427,
+      61.996965576575256
+     ],
+     [
+      -6.8198985550426565,
+      61.99686903003246
+     ],
+     [
+      -6.820196579132633,
+      61.99679365544176
+     ],
+     [
+      -6.820406279856381,
+      61.996711835860566
+     ],
+     [
+      -6.820667080285753,
+      61.99657981874793
+     ],
+     [
+      -6.8207875310461645,
+      61.99648797685161
+     ],
+     [
+      -6.8209014489845,
+      61.996434113945604
+     ],
+     [
+      -6.821070566076675,
+      61.99643730169456
+     ],
+     [
+      -6.821368272172744,
+      61.99646855082696
+     ],
+     [
+      -6.821693799566427,
+      61.99649033864565
+     ],
+     [
+      -6.822049459670445,
+      61.99654006128331
+     ],
+     [
+      -6.822150144901742,
+      61.996590047229354
+     ],
+     [
+      -6.822304202974607,
+      61.99660049096552
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 11621,
+    "feature_id": null,
+    "topomap_symb_class": "12",
+    "road_type": 110,
+    "road_surface": 5,
+    "road_width": null,
+    "recommended_speed": 10,
+    "max_weight": null,
+    "max_weight_exception": null,
+    "oneway": null,
+    "roundabout": null,
+    "tunnel": null,
+    "toll": null,
+    "restricted_access": 0,
+    "road_owner": 2,
+    "construction_year": null,
+    "street_id": null,
+    "street_name": null,
+    "designation": null,
+    "route_no": null,
+    "zip": 100,
+    "city": "T\u00f3rshavn",
+    "municipality_no": 29,
+    "municipality": "T\u00f3rshavnar",
+    "collection_type": "myndakort",
+    "aircraft": "drona",
+    "image_year": 2024,
+    "image_gsd": 5,
+    "collection_date": 1792851046000,
+    "collected_by": "KORT",
+    "modified_date": 1792976412000,
+    "modified_by": "US_SCRIPT",
+    "imported_from_usgis_db": null,
+    "imported_from_usgis": 1792990135000,
+    "stairs": null,
+    "road_status": 2,
+    "start_date": null,
+    "end_date": null,
+    "landsvegur": null,
+    "road_elevation_type": null,
+    "public_comment": null,
+    "us_internal_comment": null,
+    "data_owner": "tk",
+    "collection_year": null,
+    "shape.STLength()": 651.1669367879147,
+    "feature_id_OLD": 132961,
+    "speed_limit": 10,
+    "from_elevation_level": 0,
+    "under_construction": null,
+    "travel_direction": "B",
+    "to_elevation_level": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 11782,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -6.769331745088822,
+      61.98851134133208
+     ],
+     [
+      -6.768751851277411,
+      61.98852953757743
+     ],
+     [
+      -6.7684655823487345,
+      61.988562444191366
+     ],
+     [
+      -6.768256412188961,
+      61.98861413674959
+     ],
+     [
+      -6.768059651971484,
+      61.988681562040114
+     ],
+     [
+      -6.767946393950947,
+      61.98875010893889
+     ],
+     [
+      -6.7677764059282515,
+      61.98886569574517
+     ],
+     [
+      -6.767677310270027,
+      61.988993183262565
+     ],
+     [
+      -6.767632037953682,
+      61.98918066253101
+     ],
+     [
+      -6.76768745291249,
+      61.989306446761475
+     ],
+     [
+      -6.768315580178082,
+      61.98991752659299
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 11782,
+    "feature_id": null,
+    "topomap_symb_class": "6",
+    "road_type": 90,
+    "road_surface": 1,
+    "road_width": null,
+    "recommended_speed": 30,
+    "max_weight": null,
+    "max_weight_exception": null,
+    "oneway": null,
+    "roundabout": null,
+    "tunnel": null,
+    "toll": null,
+    "restricted_access": 0,
+    "road_owner": 2,
+    "construction_year": 2026,
+    "street_id": 3489,
+    "street_name": "Vi\u00f0 Frans\u00e1",
+    "designation": null,
+    "route_no": null,
+    "zip": 160,
+    "city": "Argir",
+    "municipality_no": 29,
+    "municipality": "T\u00f3rshavnar",
+    "collection_type": "myndakort",
+    "aircraft": "drona",
+    "image_year": 2024,
+    "image_gsd": 5,
+    "collection_date": 1792851046000,
+    "collected_by": "KORT",
+    "modified_date": 1792976412000,
+    "modified_by": "US_SCRIPT",
+    "imported_from_usgis_db": null,
+    "imported_from_usgis": 1792990135000,
+    "stairs": null,
+    "road_status": 2,
+    "start_date": null,
+    "end_date": null,
+    "landsvegur": 0,
+    "road_elevation_type": null,
+    "public_comment": null,
+    "us_internal_comment": null,
+    "data_owner": "tk",
+    "collection_year": null,
+    "shape.STLength()": 222.51016111597022,
+    "feature_id_OLD": 133122,
+    "speed_limit": null,
+    "from_elevation_level": 0,
+    "under_construction": null,
+    "travel_direction": "B",
+    "to_elevation_level": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 11783,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -6.767946393950947,
+      61.98875010893889
+     ],
+     [
+      -6.768355033887102,
+      61.98891011964411
+     ],
+     [
+      -6.7685434884457285,
+      61.98900863364086
+     ],
+     [
+      -6.768715265820219,
+      61.98915621446038
+     ],
+     [
+      -6.769272108232204,
+      61.98971870850405
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 11783,
+    "feature_id": null,
+    "topomap_symb_class": "6",
+    "road_type": 90,
+    "road_surface": 1,
+    "road_width": null,
+    "recommended_speed": 30,
+    "max_weight": null,
+    "max_weight_exception": null,
+    "oneway": null,
+    "roundabout": null,
+    "tunnel": null,
+    "toll": null,
+    "restricted_access": 0,
+    "road_owner": 2,
+    "construction_year": 2026,
+    "street_id": 3490,
+    "street_name": "Vi\u00f0 Lj\u00f3s\u00e1",
+    "designation": null,
+    "route_no": null,
+    "zip": 160,
+    "city": "Argir",
+    "municipality_no": 29,
+    "municipality": "T\u00f3rshavnar",
+    "collection_type": "myndakort",
+    "aircraft": "drona",
+    "image_year": 2024,
+    "image_gsd": 5,
+    "collection_date": 1792851046000,
+    "collected_by": "KORT",
+    "modified_date": 1792976412000,
+    "modified_by": "US_SCRIPT",
+    "imported_from_usgis_db": null,
+    "imported_from_usgis": 1792990135000,
+    "stairs": null,
+    "road_status": 2,
+    "start_date": null,
+    "end_date": null,
+    "landsvegur": null,
+    "road_elevation_type": null,
+    "public_comment": null,
+    "us_internal_comment": null,
+    "data_owner": "tk",
+    "collection_year": null,
+    "shape.STLength()": 130.53978152714706,
+    "feature_id_OLD": 133123,
+    "speed_limit": 50,
+    "from_elevation_level": 0,
+    "under_construction": null,
+    "travel_direction": "B",
+    "to_elevation_level": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 11784,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -6.767609705178195,
+      61.99032791621912
+     ],
+     [
+      -6.766637602796693,
+      61.98953838417858
+     ],
+     [
+      -6.766525121967856,
+      61.989423046228886
+     ],
+     [
+      -6.766414362890431,
+      61.98924305667291
+     ],
+     [
+      -6.7663954441047265,
+      61.9890512339801
+     ],
+     [
+      -6.766457945949699,
+      61.988876332549935
+     ],
+     [
+      -6.76659805317435,
+      61.98870364792284
+     ],
+     [
+      -6.766887330509394,
+      61.98844253057333
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 11784,
+    "feature_id": null,
+    "topomap_symb_class": "6",
+    "road_type": 90,
+    "road_surface": 1,
+    "road_width": null,
+    "recommended_speed": 30,
+    "max_weight": null,
+    "max_weight_exception": null,
+    "oneway": null,
+    "roundabout": null,
+    "tunnel": null,
+    "toll": null,
+    "restricted_access": 0,
+    "road_owner": 2,
+    "construction_year": null,
+    "street_id": 1591,
+    "street_name": "Rygsg\u00f8ta",
+    "designation": null,
+    "route_no": null,
+    "zip": 160,
+    "city": "Argir",
+    "municipality_no": 29,
+    "municipality": "T\u00f3rshavnar",
+    "collection_type": "myndakort",
+    "aircraft": "drona",
+    "image_year": 2024,
+    "image_gsd": 5,
+    "collection_date": 1792851046000,
+    "collected_by": "KORT",
+    "modified_date": 1792976412000,
+    "modified_by": "US_SCRIPT",
+    "imported_from_usgis_db": null,
+    "imported_from_usgis": 1792990135000,
+    "stairs": null,
+    "road_status": 2,
+    "start_date": null,
+    "end_date": null,
+    "landsvegur": null,
+    "road_elevation_type": null,
+    "public_comment": null,
+    "us_internal_comment": null,
+    "data_owner": "tk",
+    "collection_year": null,
+    "shape.STLength()": 231.2802671693284,
+    "feature_id_OLD": 133124,
+    "speed_limit": 50,
+    "from_elevation_level": 0,
+    "under_construction": null,
+    "travel_direction": "B",
+    "to_elevation_level": 0
+   }
+  }
+ ]
+}

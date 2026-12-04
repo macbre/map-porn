@@ -1,0 +1,2487 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": 1,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -7.189993898998962,
+       62.04689939989095
+      ],
+      [
+       -7.190735002068513,
+       62.04780890057462
+      ],
+      [
+       -7.191976500449754,
+       62.047585099910506
+      ],
+      [
+       -7.191249797866117,
+       62.04666359978131
+      ],
+      [
+       -7.189993898998962,
+       62.04689939989095
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 1,
+    "GFID": "3623f05c-4b6d-11e7-b1f8-0207177abf4e",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 7648.69260778,
+    "Shape.STLength()": 358.37291082179155
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 2,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -7.150214298947727,
+       62.05539579985961
+      ],
+      [
+       -7.151233501465768,
+       62.05581089999487
+      ],
+      [
+       -7.151924099856906,
+       62.05543569995634
+      ],
+      [
+       -7.152571200572895,
+       62.05508419988242
+      ],
+      [
+       -7.151553499486242,
+       62.054667999766004
+      ],
+      [
+       -7.150214298947727,
+       62.05539579985961
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 2,
+    "GFID": "3624176d-4b6d-11e7-b66f-0207177abf4e",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 7560.02729766,
+    "Shape.STLength()": 355.37863928608476
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 3,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -7.309178698725685,
+       62.071353099400554
+      ],
+      [
+       -7.309408602178295,
+       62.07199330006219
+      ],
+      [
+       -7.311384400051448,
+       62.07185260016124
+      ],
+      [
+       -7.311201300944022,
+       62.07121040046567
+      ],
+      [
+       -7.309178698725685,
+       62.071353099400554
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 3,
+    "GFID": "36243e7e-4b6d-11e7-a604-0207177abf4e",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 7638.62804337,
+    "Shape.STLength()": 355.9518982576464
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 4,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -7.250410697983339,
+       62.076156199779824
+      ],
+      [
+       -7.2504647992408575,
+       62.07635740038671
+      ],
+      [
+       -7.250631599888026,
+       62.07697749966687
+      ],
+      [
+       -7.251396598427687,
+       62.076929299823576
+      ],
+      [
+       -7.251194498738458,
+       62.07617100025625
+      ],
+      [
+       -7.2511777023443615,
+       62.07610800017452
+      ],
+      [
+       -7.250410697983339,
+       62.076156199779824
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 4,
+    "GFID": "3624658f-4b6d-11e7-adc9-0207177abf4e",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 3726.36100469,
+    "Shape.STLength()": 265.2901585680515
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 5,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -7.041871299428181,
+       62.19426820035973
+      ],
+      [
+       -7.044090901002225,
+       62.194614099691634
+      ],
+      [
+       -7.044590100139799,
+       62.19390729987775
+      ],
+      [
+       -7.042363899746172,
+       62.193556300538475
+      ],
+      [
+       -7.041871299428181,
+       62.19426820035973
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 5,
+    "GFID": "3624658f-4b6d-11e7-b3e4-0207177abf4e",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 10152.114913455,
+    "Shape.STLength()": 410.48288710930103
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 6,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -7.0885754986101235,
+       62.30023990030181
+      ],
+      [
+       -7.089089199970724,
+       62.30086749913844
+      ],
+      [
+       -7.089344598070202,
+       62.30117950019716
+      ],
+      [
+       -7.09068840023329,
+       62.30093909940473
+      ],
+      [
+       -7.09009279910373,
+       62.30022130028768
+      ],
+      [
+       -7.089908300823347,
+       62.30000179933864
+      ],
+      [
+       -7.0885754986101235,
+       62.30023990030181
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 6,
+    "GFID": "36248ca0-4b6d-11e7-b6c7-0207177abf4e",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 8338.497620035,
+    "Shape.STLength()": 372.84502585268376
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 7,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -7.082398200342856,
+       62.306366898980066
+      ],
+      [
+       -7.084430199251993,
+       62.30650240018509
+      ],
+      [
+       -7.084620301285618,
+       62.30588189955033
+      ],
+      [
+       -7.082569500358618,
+       62.30577010002118
+      ],
+      [
+       -7.082398200342856,
+       62.306366898980066
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 7,
+    "GFID": "3624b3b1-4b6d-11e7-ae6c-0207177abf4e",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 7312.1757256,
+    "Shape.STLength()": 350.54364786199505
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 8,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.670940100643112,
+       62.00869210002114
+      ],
+      [
+       -6.671485399667348,
+       62.00917040004407
+      ],
+      [
+       -6.672180500508031,
+       62.00899160009288
+      ],
+      [
+       -6.67161729899824,
+       62.008502099503744
+      ],
+      [
+       -6.671385799626509,
+       62.008564700307794
+      ],
+      [
+       -6.670940100643112,
+       62.00869210002114
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 8,
+    "GFID": "af97f940-4b75-11e7-90e3-fd091bd8be3f",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 2539.63907018,
+    "Shape.STLength()": 205.31792350925298
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 9,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.76438059805409,
+       62.012711299954134
+      ],
+      [
+       -6.764430000600025,
+       62.01310349992342
+      ],
+      [
+       -6.76587369979425,
+       62.01306090031516
+      ],
+      [
+       -6.765819599896768,
+       62.01267779965517
+      ],
+      [
+       -6.76438059805409,
+       62.012711299954134
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 9,
+    "GFID": "af982051-4b75-11e7-8b17-fd091bd8be3f",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 3272.905817215,
+    "Shape.STLength()": 237.80012691556277
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 10,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.778840899315901,
+       62.018078900180846
+      ],
+      [
+       -6.77820119858761,
+       62.018392800525156
+      ],
+      [
+       -6.77968110150545,
+       62.01906869976358
+      ],
+      [
+       -6.780392000543006,
+       62.01873650037467
+      ],
+      [
+       -6.780679900303368,
+       62.0186020000228
+      ],
+      [
+       -6.77917629938127,
+       62.01791430003134
+      ],
+      [
+       -6.778840899315901,
+       62.018078900180846
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 10,
+    "GFID": "af984762-4b75-11e7-8531-fd091bd8be3f",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 8041.357676615,
+    "Shape.STLength()": 365.5471601089517
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 11,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.7805005001396195,
+       62.0187824999504
+      ],
+      [
+       -6.779807100536121,
+       62.01905189955251
+      ],
+      [
+       -6.781213099927609,
+       62.01985530028886
+      ],
+      [
+       -6.782148399796681,
+       62.01948109996567
+      ],
+      [
+       -6.782326500167031,
+       62.01940989991117
+      ],
+      [
+       -6.7809140000363355,
+       62.01862180006721
+      ],
+      [
+       -6.7805005001396195,
+       62.0187824999504
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 11,
+    "GFID": "af984762-4b75-11e7-aa0f-fd091bd8be3f",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 8755.321288095,
+    "Shape.STLength()": 382.53215091990575
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 12,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.778156399171779,
+       62.02177349992071
+      ],
+      [
+       -6.7780610996715405,
+       62.02179980016289
+      ],
+      [
+       -6.777941001583185,
+       62.02185980083475
+      ],
+      [
+       -6.777788199031755,
+       62.0219553995065
+      ],
+      [
+       -6.7777173010997185,
+       62.02205630013331
+      ],
+      [
+       -6.777700900470452,
+       62.022154600146145
+      ],
+      [
+       -6.777717299077506,
+       62.02223100045
+      ],
+      [
+       -6.777788198028984,
+       62.022320999147105
+      ],
+      [
+       -6.778020199860461,
+       62.02244660072158
+      ],
+      [
+       -6.778205798853589,
+       62.02250110050429
+      ],
+      [
+       -6.778508698195486,
+       62.02254479986505
+      ],
+      [
+       -6.780640900243707,
+       62.022319000029775
+      ],
+      [
+       -6.780646299526455,
+       62.022289000121425
+      ],
+      [
+       -6.780853699545845,
+       62.02219899977721
+      ],
+      [
+       -6.780952000625295,
+       62.02209530016608
+      ],
+      [
+       -6.780979200215135,
+       62.02198879941093
+      ],
+      [
+       -6.780935600538551,
+       62.02182239998364
+      ],
+      [
+       -6.780842800154203,
+       62.02172959996936
+      ],
+      [
+       -6.7806700002709315,
+       62.02164969988536
+      ],
+      [
+       -6.7805162984954555,
+       62.02160919998582
+      ],
+      [
+       -6.780495300765485,
+       62.02157009985174
+      ],
+      [
+       -6.780253300034249,
+       62.02156310003867
+      ],
+      [
+       -6.778156399171779,
+       62.02177349992071
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 12,
+    "GFID": "af986e73-4b75-11e7-9df9-fd091bd8be3f",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 13678.88944472,
+    "Shape.STLength()": 455.637693337812
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 13,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.735592497813114,
+       62.0988069997922
+      ],
+      [
+       -6.735391098695432,
+       62.09886740010997
+      ],
+      [
+       -6.735216599228992,
+       62.09894789986562
+      ],
+      [
+       -6.735126000859954,
+       62.09910570044074
+      ],
+      [
+       -6.734939100843436,
+       62.09915600010326
+      ],
+      [
+       -6.73584510026736,
+       62.100145900455495
+      ],
+      [
+       -6.735996098907026,
+       62.100286899627555
+      ],
+      [
+       -6.7360968007334066,
+       62.100317099959526
+      ],
+      [
+       -6.736442499362967,
+       62.10034060048405
+      ],
+      [
+       -6.736747798774713,
+       62.10035059975973
+      ],
+      [
+       -6.737016298834846,
+       62.10030699945177
+      ],
+      [
+       -6.737261299639505,
+       62.100202999320445
+      ],
+      [
+       -6.737412300538819,
+       62.100092201032744
+      ],
+      [
+       -6.737455500389589,
+       62.09999660009054
+      ],
+      [
+       -6.737455500453576,
+       62.099895999089824
+      ],
+      [
+       -6.737384199677137,
+       62.09977010084092
+      ],
+      [
+       -6.737232699669794,
+       62.09962220024141
+      ],
+      [
+       -6.737030799667039,
+       62.099386500370045
+      ],
+      [
+       -6.736928899630843,
+       62.099273800326095
+      ],
+      [
+       -6.736686498479605,
+       62.09902179983443
+      ],
+      [
+       -6.736548899059195,
+       62.098900999868384
+      ],
+      [
+       -6.736186500144796,
+       62.09878350040847
+      ],
+      [
+       -6.735887800208166,
+       62.098773399410454
+      ],
+      [
+       -6.735592497813114,
+       62.0988069997922
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 13,
+    "GFID": "af986e73-4b75-11e7-88f7-fd091bd8be3f",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 14748.612694595,
+    "Shape.STLength()": 477.0404351936533
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 14,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.735630000648291,
+       62.100662399953784
+      ],
+      [
+       -6.7355924998765895,
+       62.100769700264976
+      ],
+      [
+       -6.735613899316409,
+       62.10086370038924
+      ],
+      [
+       -6.735866300724151,
+       62.101465100155856
+      ],
+      [
+       -6.738194699178931,
+       62.10130940025496
+      ],
+      [
+       -6.737889399185762,
+       62.10049400050339
+      ],
+      [
+       -6.737745099393447,
+       62.100467099843854
+      ],
+      [
+       -6.737018100018425,
+       62.10053690032433
+      ],
+      [
+       -6.737031698401596,
+       62.10057079901454
+      ],
+      [
+       -6.73642350027756,
+       62.10062450036606
+      ],
+      [
+       -6.736400301247336,
+       62.10059000008211
+      ],
+      [
+       -6.735630000648291,
+       62.100662399953784
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 14,
+    "GFID": "af989584-4b75-11e7-92c2-fd091bd8be3f",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 11364.73252279,
+    "Shape.STLength()": 434.14884293093075
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 15,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.722186000368805,
+       62.1054261998253
+      ],
+      [
+       -6.722658499336792,
+       62.10621820099195
+      ],
+      [
+       -6.72275060115221,
+       62.106375099705154
+      ],
+      [
+       -6.724064400879685,
+       62.106211499661775
+      ],
+      [
+       -6.723523000089678,
+       62.10525709908197
+      ],
+      [
+       -6.722186000368805,
+       62.1054261998253
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 15,
+    "GFID": "af98bc95-4b75-11e7-a086-fd091bd8be3f",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "LN66205",
+    "modified_date": 1699098771000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 7871.941855645,
+    "Shape.STLength()": 363.13870791885273
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 16,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.789700744213934,
+       62.160035525599774
+      ],
+      [
+       -6.788474901243572,
+       62.15920960076162
+      ],
+      [
+       -6.788127499356889,
+       62.159327499770974
+      ],
+      [
+       -6.787347399013162,
+       62.1595924004942
+      ],
+      [
+       -6.788566300037759,
+       62.16041430036623
+      ],
+      [
+       -6.789700744213934,
+       62.160035525599774
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 16,
+    "GFID": "af98bc95-4b75-11e7-9bfd-fd091bd8be3f",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 8117.082853075,
+    "Shape.STLength()": 368.80160618408354
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 17,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.74490609926595,
+       62.19997889910562
+      ],
+      [
+       -6.7461994992074725,
+       62.19997619995976
+      ],
+      [
+       -6.746253400189932,
+       62.19926580045998
+      ],
+      [
+       -6.746256199340161,
+       62.19922890043124
+      ],
+      [
+       -6.746266699477338,
+       62.198991399597084
+      ],
+      [
+       -6.744947000466243,
+       62.19897270015253
+      ],
+      [
+       -6.74490609926595,
+       62.19997889910562
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 17,
+    "GFID": "af98e3a6-4b75-11e7-ab14-fd091bd8be3f",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 7564.638809875,
+    "Shape.STLength()": 358.03037958707085
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 18,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.712829698648498,
+       62.20458770002489
+      ],
+      [
+       -6.714362198923869,
+       62.205269400417976
+      ],
+      [
+       -6.714681800214849,
+       62.20511479991982
+      ],
+      [
+       -6.71529509875642,
+       62.20481740021805
+      ],
+      [
+       -6.713760901701449,
+       62.20413409955307
+      ],
+      [
+       -6.712829698648498,
+       62.20458770002489
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 18,
+    "GFID": "af990ab7-4b75-11e7-b207-fd091bd8be3f",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 7717.81445981,
+    "Shape.STLength()": 360.49338546015935
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 19,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.580491600009394,
+       62.22413880090283
+      ],
+      [
+       -6.580065798876553,
+       62.2243513998455
+      ],
+      [
+       -6.579347701156586,
+       62.22472380033478
+      ],
+      [
+       -6.579104598954201,
+       62.22486430043512
+      ],
+      [
+       -6.580072198572274,
+       62.22529719983974
+      ],
+      [
+       -6.5804519012237845,
+       62.22510909917641
+      ],
+      [
+       -6.581012199383724,
+       62.224834700006106
+      ],
+      [
+       -6.5815474999269705,
+       62.224555199296894
+      ],
+      [
+       -6.580563299584944,
+       62.224111600189836
+      ],
+      [
+       -6.580491600009394,
+       62.22413880090283
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 19,
+    "GFID": "af990ab7-4b75-11e7-bb84-fd091bd8be3f",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 8107.149588935,
+    "Shape.STLength()": 366.90818375586036
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 20,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.813091801333941,
+       62.24457179940842
+      ],
+      [
+       -6.813249500362916,
+       62.245180300394324
+      ],
+      [
+       -6.815291499456514,
+       62.245091899930145
+      ],
+      [
+       -6.815156702320998,
+       62.2444746008363
+      ],
+      [
+       -6.813091801333941,
+       62.24457179940842
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 20,
+    "GFID": "af9931c8-4b75-11e7-b1b1-fd091bd8be3f",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 7369.231909425,
+    "Shape.STLength()": 351.9307293569304
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 21,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.708756798988069,
+       61.40647060064845
+      ],
+      [
+       -6.709689499479985,
+       61.40687939955019
+      ],
+      [
+       -6.711035999680143,
+       61.40615479999323
+      ],
+      [
+       -6.71007140110097,
+       61.40576309946493
+      ],
+      [
+       -6.708756798988069,
+       61.40647060064845
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 21,
+    "GFID": "f1f57db5-4b71-11e7-b8f2-92c6247b835e",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 7213.24978917,
+    "Shape.STLength()": 348.74717015412506
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 22,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.834855998729502,
+       61.466088999603635
+      ],
+      [
+       -6.835699101800272,
+       61.46665959962597
+      ],
+      [
+       -6.836565698563331,
+       61.46639899937684
+      ],
+      [
+       -6.836803699719988,
+       61.46635799991799
+      ],
+      [
+       -6.837361800505448,
+       61.46613150026023
+      ],
+      [
+       -6.837355298992001,
+       61.466097000137225
+      ],
+      [
+       -6.837459301395457,
+       61.466047900525275
+      ],
+      [
+       -6.836643500437603,
+       61.465450399514985
+      ],
+      [
+       -6.834855998729502,
+       61.466088999603635
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 22,
+    "GFID": "f1f5a4c6-4b71-11e7-87bd-92c6247b835e",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 9648.37285048,
+    "Shape.STLength()": 395.0568158206046
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 23,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.789843698881045,
+       61.5510857992771
+      ],
+      [
+       -6.791433899311968,
+       61.55170389940874
+      ],
+      [
+       -6.792203399352609,
+       61.55126019958279
+      ],
+      [
+       -6.79213669923121,
+       61.55120630022001
+      ],
+      [
+       -6.7906132002523,
+       61.550621499498824
+      ],
+      [
+       -6.789843698881045,
+       61.5510857992771
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 23,
+    "GFID": "f1f5a4c6-4b71-11e7-b459-92c6247b835e",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 7270.169277635,
+    "Shape.STLength()": 350.1282933392946
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 24,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.8516140022700736,
+       61.561931199936325
+      ],
+      [
+       -6.850864701078009,
+       61.56200309989424
+      ],
+      [
+       -6.850850900956046,
+       61.5620832999311
+      ],
+      [
+       -6.850801199691147,
+       61.56256160009039
+      ],
+      [
+       -6.850870300259445,
+       61.56275239973335
+      ],
+      [
+       -6.850925600906871,
+       61.56276069965423
+      ],
+      [
+       -6.853029500069667,
+       61.56279659965856
+      ],
+      [
+       -6.853126301188506,
+       61.56276070074277
+      ],
+      [
+       -6.853198199231604,
+       61.56227959963694
+      ],
+      [
+       -6.853195399610637,
+       61.562088799742305
+      ],
+      [
+       -6.853162300024034,
+       61.56199479970846
+      ],
+      [
+       -6.853145700663422,
+       61.56198099929909
+      ],
+      [
+       -6.852393700794474,
+       61.56195330125856
+      ],
+      [
+       -6.852371500080054,
+       61.56190910018811
+      ],
+      [
+       -6.852379800112119,
+       61.561823399514175
+      ],
+      [
+       -6.8516581998049615,
+       61.56181789956998
+      ],
+      [
+       -6.8516140022700736,
+       61.561931199936325
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 24,
+    "GFID": "f1f5cbd7-4b71-11e7-891f-92c6247b835e",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 11872.674312775,
+    "Shape.STLength()": 439.3393751206491
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 25,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.951431900164862,
+       61.60255789998471
+      ],
+      [
+       -6.952578301442052,
+       61.6028579997905
+      ],
+      [
+       -6.95353759969715,
+       61.601968000297894
+      ],
+      [
+       -6.952386000670869,
+       61.60168329989493
+      ],
+      [
+       -6.951431900164862,
+       61.60255789998471
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 25,
+    "GFID": "f1f5cbd7-4b71-11e7-9a45-92c6247b835e",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 7651.26321742,
+    "Shape.STLength()": 359.62944948551285
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 26,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.830121199143653,
+       61.858375199082246
+      ],
+      [
+       -6.830460999800232,
+       61.85898200006971
+      ],
+      [
+       -6.832448299728739,
+       61.85872470057265
+      ],
+      [
+       -6.832105899017667,
+       61.85811599990362
+      ],
+      [
+       -6.830121199143653,
+       61.858375199082246
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 26,
+    "GFID": "f1f5f2e8-4b71-11e7-a205-92c6247b835e",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 7597.550695205,
+    "Shape.STLength()": 357.0066630001859
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 27,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.8016961005928644,
+       61.99539400000081
+      ],
+      [
+       -6.803720199707462,
+       61.995487500009396
+      ],
+      [
+       -6.803847698887893,
+       61.99489769950663
+      ],
+      [
+       -6.8018269993301175,
+       61.99478559967855
+      ],
+      [
+       -6.8016961005928644,
+       61.99539400000081
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 27,
+    "GFID": "f1f619f9-4b71-11e7-90be-92c6247b835e",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 7153.9887144,
+    "Shape.STLength()": 347.4374214489477
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 28,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.779087061181602,
+       62.033487421892566
+      ],
+      [
+       -6.778310921137325,
+       62.032564066904996
+      ],
+      [
+       -6.776978552678588,
+       62.03280977634424
+      ],
+      [
+       -6.777764645154007,
+       62.033735503971975
+      ],
+      [
+       -6.779087061181602,
+       62.033487421892566
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 28,
+    "GFID": null,
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "No copyright or restriction of rights of use is asserted by originator of this information.",
+    "SDV": "2021-11-17",
+    "SDP": "N_A",
+    "SRT": 0,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": null,
+    "modified_date": 946684800000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 8283.65745991,
+    "Shape.STLength()": 371.15902914602185
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 29,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.769533108518403,
+       62.105528893483715
+      ],
+      [
+       -6.76934683805929,
+       62.105650188582814
+      ],
+      [
+       -6.768953307347514,
+       62.10592139799673
+      ],
+      [
+       -6.769965009920542,
+       62.1062538999369
+      ],
+      [
+       -6.770545214214992,
+       62.105858096126944
+      ],
+      [
+       -6.769533108518403,
+       62.105528893483715
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 29,
+    "GFID": null,
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "No copyright or restriction of rights of use is asserted by originator of this information.",
+    "SDV": "2021-11-18",
+    "SDP": "N_A",
+    "SRT": 0,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": null,
+    "modified_date": 946684800000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 3445.837476295,
+    "Shape.STLength()": 235.57899364318038
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 30,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.577463928250586,
+       62.22532171066067
+      ],
+      [
+       -6.577504831517069,
+       62.22529451464552
+      ],
+      [
+       -6.577671436805467,
+       62.225307813539516
+      ],
+      [
+       -6.5778081380186855,
+       62.225308472704306
+      ],
+      [
+       -6.577980669126877,
+       62.22529039321992
+      ],
+      [
+       -6.578133453683228,
+       62.225258963784704
+      ],
+      [
+       -6.5782478155454545,
+       62.225226088521644
+      ],
+      [
+       -6.578345261541353,
+       62.22518120183729
+      ],
+      [
+       -6.578441382610657,
+       62.22512900266533
+      ],
+      [
+       -6.578513320036674,
+       62.22507540019173
+      ],
+      [
+       -6.578558382140123,
+       62.22500909124255
+      ],
+      [
+       -6.578579110647873,
+       62.22495201143792
+      ],
+      [
+       -6.578587008328473,
+       62.224896221543055
+      ],
+      [
+       -6.578567936492969,
+       62.22483436932691
+      ],
+      [
+       -6.578702831824173,
+       62.224758366089524
+      ],
+      [
+       -6.577032823616332,
+       62.224142651763565
+      ],
+      [
+       -6.576662452025477,
+       62.22405514320627
+      ],
+      [
+       -6.576564349768785,
+       62.22404554169598
+      ],
+      [
+       -6.576424893784291,
+       62.22404046451625
+      ],
+      [
+       -6.576273873590609,
+       62.22404797759692
+      ],
+      [
+       -6.576136920145665,
+       62.224067492516355
+      ],
+      [
+       -6.57603268342343,
+       62.22408910104173
+      ],
+      [
+       -6.57590827496074,
+       62.2241279241871
+      ],
+      [
+       -6.575812272019066,
+       62.2241714846979
+      ],
+      [
+       -6.575736183225696,
+       62.224216434915625
+      ],
+      [
+       -6.575668475623319,
+       62.224272706659804
+      ],
+      [
+       -6.5756104470385415,
+       62.22434960518142
+      ],
+      [
+       -6.575586446113919,
+       62.22443657571677
+      ],
+      [
+       -6.575606745774458,
+       62.22451172092494
+      ],
+      [
+       -6.575476059748633,
+       62.22459172069104
+      ],
+      [
+       -6.577463928250586,
+       62.22532171066067
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 30,
+    "GFID": null,
+    "F_CODE": "AK040",
+    "FUN": 0,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "No copyright or restriction of rights of use is asserted by originator of this information.",
+    "SDV": "2022-08-10",
+    "SDP": "N_A",
+    "SRT": 0,
+    "TXT": "N_A",
+    "collected_by": "LN66205",
+    "collection_date": 1660124754000,
+    "modified_by": "LN66205",
+    "modified_date": 1660124754000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 13989.145428005,
+    "Shape.STLength()": 469.17131233361175
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 31,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.533504776334047,
+       62.301525467658244
+      ],
+      [
+       -6.5341793312736405,
+       62.301215567153
+      ],
+      [
+       -6.533313530528912,
+       62.300810143734836
+      ],
+      [
+       -6.53264397637718,
+       62.301118143869715
+      ],
+      [
+       -6.533504776334047,
+       62.301525467658244
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 31,
+    "GFID": null,
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "No copyright or restriction of rights of use is asserted by originator of this information.",
+    "SDV": "2022-08-11",
+    "SDP": "N_A",
+    "SRT": 0,
+    "TXT": "N_A",
+    "collected_by": "LN66205",
+    "collection_date": 1660210521000,
+    "modified_by": "LN66205",
+    "modified_date": 1660210521000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 3121.321724215,
+    "Shape.STLength()": 225.39956838166825
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 32,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.789700744213934,
+       62.160035525599774
+      ],
+      [
+       -6.788566300037759,
+       62.16041430036623
+      ],
+      [
+       -6.78971080026077,
+       62.16004230010527
+      ],
+      [
+       -6.789700744213934,
+       62.160035525599774
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 32,
+    "GFID": "af98bc95-4b75-11e7-9bfd-fd091bd8be3f",
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": "LN66205",
+    "collection_date": 1664370364000,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1728298097000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 33.385073925,
+    "Shape.STLength()": 146.21801270208954
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 33,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.532750438961133,
+       62.36055311290781
+      ],
+      [
+       -6.532152281916616,
+       62.360386011372086
+      ],
+      [
+       -6.531767488672149,
+       62.36081208995764
+      ],
+      [
+       -6.531764913511786,
+       62.36089120091496
+      ],
+      [
+       -6.532196423331099,
+       62.360996068436954
+      ],
+      [
+       -6.532750438961133,
+       62.36055311290781
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 33,
+    "GFID": null,
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": null,
+    "SDV": "2024-09-10",
+    "SDP": null,
+    "SRT": 0,
+    "TXT": null,
+    "collected_by": "TOPOKORT",
+    "collection_date": 1725968311000,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1725968311000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 1862.49495528,
+    "Shape.STLength()": 178.7675236589783
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 34,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.533064716843166,
+       62.35972886052909
+      ],
+      [
+       -6.533146861174207,
+       62.35958791174962
+      ],
+      [
+       -6.53257094387771,
+       62.359516943958674
+      ],
+      [
+       -6.532500099149982,
+       62.35965863112258
+      ],
+      [
+       -6.533064716843166,
+       62.35972886052909
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 34,
+    "GFID": null,
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": null,
+    "SDV": "2024-09-10",
+    "SDP": null,
+    "SRT": 0,
+    "TXT": null,
+    "collected_by": "TOPOKORT",
+    "collection_date": 1725968816000,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1725968816000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 496.24122569,
+    "Shape.STLength()": 93.60385061308043
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 35,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.754737957594698,
+       62.18657653766801
+      ],
+      [
+       -6.7547763359681126,
+       62.18640247544148
+      ],
+      [
+       -6.753979655051983,
+       62.186357531369325
+      ],
+      [
+       -6.753944204870051,
+       62.18653436310518
+      ],
+      [
+       -6.754737957594698,
+       62.18657653766801
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 35,
+    "GFID": null,
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": null,
+    "SDV": null,
+    "SDP": null,
+    "SRT": 0,
+    "TXT": null,
+    "collected_by": "TOPOKORT",
+    "collection_date": 1726128595000,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1726128595000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 819.094184805,
+    "Shape.STLength()": 122.6892911142081
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 36,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.706974747921588,
+       62.209551640387666
+      ],
+      [
+       -6.7067223816362525,
+       62.20983836432407
+      ],
+      [
+       -6.707051029070794,
+       62.209928392093694
+      ],
+      [
+       -6.707498971472894,
+       62.20967508929697
+      ],
+      [
+       -6.706974747921588,
+       62.209551640387666
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 36,
+    "GFID": null,
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": null,
+    "SDV": null,
+    "SDP": null,
+    "SRT": 0,
+    "TXT": null,
+    "collected_by": "TOPOKORT",
+    "collection_date": 1726221393000,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1726221393000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 884.5359331,
+    "Shape.STLength()": 121.53905488815685
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 37,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.860490917008135,
+       62.27805682062859
+      ],
+      [
+       -6.860442919085543,
+       62.27804077595111
+      ],
+      [
+       -6.8603880214217465,
+       62.278031122733886
+      ],
+      [
+       -6.860314785808383,
+       62.27802731649297
+      ],
+      [
+       -6.860249533408187,
+       62.278029383677115
+      ],
+      [
+       -6.860183107260982,
+       62.278037848956764
+      ],
+      [
+       -6.860146418008013,
+       62.278051142724145
+      ],
+      [
+       -6.860138227616351,
+       62.27808952673411
+      ],
+      [
+       -6.860155391385452,
+       62.27809060996407
+      ],
+      [
+       -6.860137584549669,
+       62.27822816458285
+      ],
+      [
+       -6.860121547463871,
+       62.27823081421788
+      ],
+      [
+       -6.860117925319409,
+       62.27827133562812
+      ],
+      [
+       -6.86017392042796,
+       62.278291121095755
+      ],
+      [
+       -6.8602345605709765,
+       62.27829651456721
+      ],
+      [
+       -6.860335270585053,
+       62.278299815494194
+      ],
+      [
+       -6.860401660233076,
+       62.27829934923881
+      ],
+      [
+       -6.860462376931133,
+       62.27828821234091
+      ],
+      [
+       -6.860490917008135,
+       62.27805682062859
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 37,
+    "GFID": null,
+    "F_CODE": "AK040",
+    "FUN": 6,
+    "NAM": null,
+    "NFI": null,
+    "NFN": null,
+    "SMC": 0,
+    "ACC": 1,
+    "CCN": null,
+    "SDV": null,
+    "SDP": null,
+    "SRT": 0,
+    "TXT": null,
+    "collected_by": "TOPOKORT",
+    "collection_date": 1726481396000,
+    "modified_by": "TOPOKORT",
+    "modified_date": 1726481396000,
+    "imported_from_usgis": 1737554052000,
+    "Shape.STArea()": 506.972671445,
+    "Shape.STLength()": 90.0466116231084
+   }
+  }
+ ]
+}
