@@ -323,12 +323,21 @@ NO_PAGINATION = False
 # POLYGONS_TO_POINTS = False
 
 # https://gis.us.fo/arcgis/rest/services/topo/topo_20/MapServer/133
+# ARCGIS_SERVER = 'gis.us.fo'
+# FOLDER = 'topo'
+# SERVICE = 'topo_20'
+# MAP_ID = 133
+# PROPERTY_NAME = None
+# PROPERTY_VALUE = "park_area"
+# POLYGONS_TO_POINTS = False
+
+# https://gis.us.fo/arcgis/rest/services/topo/topo_20/MapServer/93
 ARCGIS_SERVER = 'gis.us.fo'
 FOLDER = 'topo'
 SERVICE = 'topo_20'
-MAP_ID = 133
+MAP_ID = 93
 PROPERTY_NAME = None
-PROPERTY_VALUE = "park_area"
+PROPERTY_VALUE = "extraction_mine"
 POLYGONS_TO_POINTS = False
 
 # TODO: https://gis.us.fo/arcgis/rest/services/annad/us_flogmyndir/MapServer

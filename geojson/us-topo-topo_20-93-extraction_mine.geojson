@@ -1,0 +1,236 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": 1,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.920713001010401,
+     61.57882579968714
+    ]
+   },
+   "properties": {
+    "OBJECTID": 1,
+    "GFID": "f829efee-4b71-11e7-9f33-92c6247b835e",
+    "F_CODE": "AA010",
+    "FUN": 2,
+    "MZN": 9,
+    "NAM": "UNK",
+    "NFI": "N_A",
+    "NFN": "N_A",
+    "PPO": 18,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": null,
+    "modified_date": 946684800000,
+    "imported_from_usgis": 1737552873000
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 2,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.902933400200231,
+     61.554732700095904
+    ]
+   },
+   "properties": {
+    "OBJECTID": 2,
+    "GFID": "f82a16ff-4b71-11e7-9346-92c6247b835e",
+    "F_CODE": "AA010",
+    "FUN": 2,
+    "MZN": 9,
+    "NAM": "UNK",
+    "NFI": "N_A",
+    "NFN": "N_A",
+    "PPO": 18,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": null,
+    "modified_date": 946684800000,
+    "imported_from_usgis": 1737552873000
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 3,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.8989512000323385,
+     61.55525810037121
+    ]
+   },
+   "properties": {
+    "OBJECTID": 3,
+    "GFID": "f82a3e10-4b71-11e7-b2c7-92c6247b835e",
+    "F_CODE": "AA010",
+    "FUN": 2,
+    "MZN": 9,
+    "NAM": "UNK",
+    "NFI": "N_A",
+    "NFN": "N_A",
+    "PPO": 18,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": null,
+    "modified_date": 946684800000,
+    "imported_from_usgis": 1737552873000
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 4,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.897965100388036,
+     61.555086700034586
+    ]
+   },
+   "properties": {
+    "OBJECTID": 4,
+    "GFID": "f82a6521-4b71-11e7-9622-92c6247b835e",
+    "F_CODE": "AA010",
+    "FUN": 2,
+    "MZN": 9,
+    "NAM": "UNK",
+    "NFI": "N_A",
+    "NFN": "N_A",
+    "PPO": 18,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": null,
+    "modified_date": 946684800000,
+    "imported_from_usgis": 1737552873000
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 5,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.896990499011056,
+     61.5546031990426
+    ]
+   },
+   "properties": {
+    "OBJECTID": 5,
+    "GFID": "f82a8c32-4b71-11e7-8b1f-92c6247b835e",
+    "F_CODE": "AA010",
+    "FUN": 2,
+    "MZN": 9,
+    "NAM": "UNK",
+    "NFI": "N_A",
+    "NFN": "N_A",
+    "PPO": 18,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": null,
+    "modified_date": 946684800000,
+    "imported_from_usgis": 1737552873000
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 6,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.895951100362907,
+     61.55309559991976
+    ]
+   },
+   "properties": {
+    "OBJECTID": 6,
+    "GFID": "f82a8c32-4b71-11e7-8df7-92c6247b835e",
+    "F_CODE": "AA010",
+    "FUN": 2,
+    "MZN": 9,
+    "NAM": "UNK",
+    "NFI": "N_A",
+    "NFN": "N_A",
+    "PPO": 18,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": null,
+    "modified_date": 946684800000,
+    "imported_from_usgis": 1737552873000
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 7,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.895402901981722,
+     61.552539799766414
+    ]
+   },
+   "properties": {
+    "OBJECTID": 7,
+    "GFID": "f82ab343-4b71-11e7-827d-92c6247b835e",
+    "F_CODE": "AA010",
+    "FUN": 2,
+    "MZN": 9,
+    "NAM": "UNK",
+    "NFI": "N_A",
+    "NFN": "N_A",
+    "PPO": 18,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": null,
+    "modified_date": 946684800000,
+    "imported_from_usgis": 1737552873000
+   }
+  }
+ ]
+}
