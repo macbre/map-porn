@@ -1,0 +1,105 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": 1,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.7701393996629315,
+       62.02463990003867
+      ],
+      [
+       -6.770179099324686,
+       62.02470070003081
+      ],
+      [
+       -6.770477699774929,
+       62.02465769990022
+      ],
+      [
+       -6.770438000726213,
+       62.02459700049307
+      ],
+      [
+       -6.7701393996629315,
+       62.02463990003867
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 1,
+    "GFID": "af916965-4b75-11e7-a37f-fd091bd8be3f",
+    "F_CODE": "AJ110",
+    "FUN": 6,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": null,
+    "modified_date": 946684800000,
+    "imported_from_usgis": 1737553038000,
+    "Shape.STArea()": 115.79234236,
+    "Shape.STLength()": 46.86403394295052
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 2,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -6.770177900899809,
+       62.02473450031789
+      ],
+      [
+       -6.770213498479237,
+       62.02479599964939
+      ],
+      [
+       -6.770548199684489,
+       62.02475320030725
+      ],
+      [
+       -6.770512500256212,
+       62.02469169999591
+      ],
+      [
+       -6.770177900899809,
+       62.02473450031789
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "OBJECTID": 2,
+    "GFID": "af919076-4b75-11e7-aade-fd091bd8be3f",
+    "F_CODE": "AJ110",
+    "FUN": 6,
+    "ACC": 1,
+    "CCN": "Copyright 2016 by MOD DNK",
+    "SDV": "2016-01-01",
+    "SDP": "Pleiades Multispectral and Panchromatic Monoscopic Imagery",
+    "SRT": 110,
+    "TXT": "N_A",
+    "collected_by": null,
+    "collection_date": null,
+    "modified_by": null,
+    "modified_date": 946684800000,
+    "imported_from_usgis": 1737553038000,
+    "Shape.STArea()": 128.988574115,
+    "Shape.STLength()": 50.523978537299755
+   }
+  }
+ ]
+}

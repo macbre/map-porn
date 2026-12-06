@@ -287,12 +287,48 @@ NO_PAGINATION = False
 # POLYGONS_TO_POINTS = False
 
 # https://gis.us.fo/arcgis/rest/services/topo/topo_20/MapServer/111
+# ARCGIS_SERVER = 'gis.us.fo'
+# FOLDER = 'topo'
+# SERVICE = 'topo_20'
+# MAP_ID = 111
+# PROPERTY_NAME = None
+# PROPERTY_VALUE = "racetrack"
+# POLYGONS_TO_POINTS = False
+
+# https://gis.us.fo/arcgis/rest/services/topo/topo_20/MapServer/139
+# ARCGIS_SERVER = 'gis.us.fo'
+# FOLDER = 'topo'
+# SERVICE = 'topo_20'
+# MAP_ID = 139
+# PROPERTY_NAME = None
+# PROPERTY_VALUE = "cemetery"
+# POLYGONS_TO_POINTS = False
+
+# https://gis.us.fo/arcgis/rest/services/topo/topo_20/MapServer/141
+# ARCGIS_SERVER = 'gis.us.fo'
+# FOLDER = 'topo'
+# SERVICE = 'topo_20'
+# MAP_ID = 141
+# PROPERTY_NAME = None
+# PROPERTY_VALUE = "fortification"
+# POLYGONS_TO_POINTS = False
+
+# https://gis.us.fo/arcgis/rest/services/topo/topo_20/MapServer/140
+# ARCGIS_SERVER = 'gis.us.fo'
+# FOLDER = 'topo'
+# SERVICE = 'topo_20'
+# MAP_ID = 140
+# PROPERTY_NAME = None
+# PROPERTY_VALUE = "greenhouse"
+# POLYGONS_TO_POINTS = False
+
+# https://gis.us.fo/arcgis/rest/services/topo/topo_20/MapServer/133
 ARCGIS_SERVER = 'gis.us.fo'
 FOLDER = 'topo'
 SERVICE = 'topo_20'
-MAP_ID = 111
+MAP_ID = 133
 PROPERTY_NAME = None
-PROPERTY_VALUE = "racetrack"
+PROPERTY_VALUE = "park_area"
 POLYGONS_TO_POINTS = False
 
 # TODO: https://gis.us.fo/arcgis/rest/services/annad/us_flogmyndir/MapServer
